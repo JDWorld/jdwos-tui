@@ -1,6 +1,6 @@
 pkgname=jdwos-lais
 pkgver=6.6.6
-pkgdesc=NetBird P2P VPN Suite
+pkgdesc=Local Agent AI Suite
 dependencies=ollama opencode
 dependenciesdeb=ollama opencode
 architecture=x86_64 / JDW
