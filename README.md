@@ -1,9 +1,9 @@
-🔥 JÐWØ®LÐ ØS — TUI Repository (jdwos-tui)
+## 🔥 JÐWØ®LÐ ØS — TUI Repository (jdwos-tui)
 
 Repository ufficiale dedicato esclusivamente alle Text User Interface (TUI) proprietarie nate per l'ecosistema JÐWØ®LÐ ØS (Arch Linux secondo Mr_Jack).
 Ogni modulo presente in questo repository è progettato per girare in modo nativo e leggero dentro terminali moderni (ottimizzato per Kitty con motore grafico TrueColor 24-bit e hyperlink cliccabili OSC 8).
 
-🧩 Cosa trovi in questo Repository
+## 🧩 Cosa trovi in questo Repository
 
 * Inferno Core 666 (jdwos-ic666): L'hub centrale delle utility di sistema da terminale (Nuke, Stream Player, Media Control).
 * Local Agent AI Suite (jdwos-lais): Gestione offline e on-demand di agenti AI locali su CPU/RAM (Ollama + modelli Qwen Coder + OpenCode TUI).
