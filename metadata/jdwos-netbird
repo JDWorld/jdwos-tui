@@ -1,12 +1,13 @@
 pkgname=jdwos-netbird
 pkgver=6.6.6
 pkgdesc=NetBird P2P VPN Suite
+pkgtags=Netbird p2p vpn mesh rete private dns service hosting local ssh
 dependencies=jdwos-ic666
 dependenciesdeb=jdwos-ic666
 architecture=x86_64 / JDW
 license=Simplified BSD License
 maintainer=JDWorld
-package_size=20K
-installed_size=20K
+package_size=44K
+installed_size=44K
 build_date=05-07-2026
-update_date=20-12-2026
+update_date=27-12-2026

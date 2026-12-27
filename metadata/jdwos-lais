@@ -1,12 +1,13 @@
 pkgname=jdwos-lais
 pkgver=6.6.6
-pkgdesc=Local Agent AI Suite
+pkgdesc=Local Agent AI TUI
+pkgtags=lais local agent ai tui opencode qwen ollama cloud 666
 dependencies=ollama opencode
 dependenciesdeb=ollama opencode
 architecture=x86_64 / JDW
 license=Simplified BSD License
 maintainer=JDWorld
-package_size=7K
-installed_size=7K
+package_size=40K
+installed_size=40K
 build_date=21-12-2026
-update_date=21-12-2026
+update_date=27-12-2026

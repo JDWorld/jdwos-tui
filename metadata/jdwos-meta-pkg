@@ -1,12 +1,13 @@
 pkgname=jdwos-meta-pkg
 pkgver=6.6.6
-pkgdesc=JÐWØ®LÐ ØS: META-PKG
+pkgdesc=JÐWØ®LÐ ØS META-PKG SELECTOR
+pkgtags=meta-pacchetto meta-pkg selector plasma kde gnome cinnamon tui 666
 dependencies=nessuna
 dependenciesdeb=nessuna
 architecture=x86_64 / JDW
 license=Simplified BSD License
 maintainer=JDWorld
-package_size=12K
-installed_size=12K
+package_size=40K
+installed_size=40K
 build_date=22-11-2026
-update_date=20-12-2026
+update_date=27-12-2026
