@@ -5,10 +5,10 @@ Ogni modulo presente in questo repository è progettato per girare in modo nativ
 
 🧩 Cosa trovi in questo Repository
 
-• Inferno Core 666 (jdwos-ic666): L'hub centrale delle utility di sistema da terminale (Nuke, Stream Player, Media Control).
-• Local Agent AI Suite (jdwos-lais): Gestione offline e on-demand di agenti AI locali su CPU/RAM (Ollama + modelli Qwen Coder + OpenCode TUI).
-• Meta-Package Selector (jdwos-meta-pkg) & Edizioni (plasma, gnome, cinnamon, junior): Selettore interattivo e profili completi per trasformare una base Arch minimale in JÐWØ®LÐ ØS.
-• Ed altro ancora...
+* Inferno Core 666 (jdwos-ic666): L'hub centrale delle utility di sistema da terminale (Nuke, Stream Player, Media Control).
+* Local Agent AI Suite (jdwos-lais): Gestione offline e on-demand di agenti AI locali su CPU/RAM (Ollama + modelli Qwen Coder + OpenCode TUI).
+* Meta-Package Selector (jdwos-meta-pkg) & Edizioni (plasma, gnome, cinnamon, junior): Selettore interattivo e profili completi per trasformare una base Arch minimale in JÐWØ®LÐ ØS.
+* Ed altro ancora...
 
 Niente database pesanti, niente rallentamenti, niente compilazioni infinite e nessun repository di terze parti da aggiungere (la logica è integrata nel core). Tutto ciò che serve come dipendenza viene prelevato direttamente dai repository ufficiali stabili di Arch Linux.
 
